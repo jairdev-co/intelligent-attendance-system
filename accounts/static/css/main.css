@@ -262,10 +262,6 @@ body {
         box-sizing: border-box;
     }
 
-    .main-container h2 {
-        font-size: 22px;
-    }
-
     /* Filters: one per line, full width */
     .filters-bar,
     .filter-form,

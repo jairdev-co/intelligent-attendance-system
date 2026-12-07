@@ -10,7 +10,7 @@
 
 <div class="register-container">
     <img src="{% static 'img/logo-cesmag.png' %}" srcset="{% static 'img/logo-cesmag.png' %} 2x, {% static 'img/logo-cesmag@3x.png' %} 3x" alt="Universidad CESMAG" class="title-logo" width="80" height="80">
-    <a href="{% url 'users' %}"><h2>Registro de Usuario</h2></a>
+    <a href="{% url 'users' %}"><h2>Registrar Usuario</h2></a>
     <form id="register-form" method="POST" action="{% url 'register' %}">
         {% csrf_token %}
         <input type="text" id="username" name="username" placeholder="Nombre de usuario" maxlength="150" required>

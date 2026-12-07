@@ -236,9 +236,6 @@ body {
         box-sizing: border-box;
     }
 
-    .user-container h2 {
-        font-size: 22px;
-    }
     /* Cards: both buttons stacked and full width, easy to tap */
     .table-users td:last-child {
         white-space: normal;

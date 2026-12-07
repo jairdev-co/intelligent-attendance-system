@@ -49,10 +49,6 @@ body {
     color: var(--text-color);
 }
 
-.login-container a {
-    color: inherit;
-}
-
 /* Form fields */
 .login-container form p {
     text-align: left;

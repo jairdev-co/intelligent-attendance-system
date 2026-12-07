@@ -166,10 +166,6 @@ button[type="submit"]:hover {
         margin: 30px auto;
     }
 
-    h2 {
-        font-size: 22px;
-    }
-
     button,
     input {
         padding: 10px;
