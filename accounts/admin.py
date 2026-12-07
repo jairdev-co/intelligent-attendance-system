@@ -20,3 +20,4 @@ class AttendanceAdmin(admin.ModelAdmin):
     search_fields = ['user__username']
     list_filter = ['attendance_type', 'timestamp']
     date_hierarchy = 'timestamp'
+    
